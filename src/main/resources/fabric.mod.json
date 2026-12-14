@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "smoothguiscale",
+  "version": "1.1.0",
+  "name": "Smooth GUI Scale",
+  "description": "Adds in-between GUI scales (2.1, 2.2, 2.3, ...) with crisp, non-blurry rendering. Compatible with Sodium.",
+  "authors": ["EnderDevelopment"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": ["com.enderdevelopment.smoothguiscale.SmoothGuiScaleMod"],
+    "client": ["com.enderdevelopment.smoothguiscale.client.SmoothGuiScaleClientMod"]
+  },
+  "mixins": ["smoothguiscale.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": ">=26.2",
+    "java": ">=25"
+  }
+}

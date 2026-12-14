@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "com.enderdevelopment.smoothguiscale.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "minVersion": "0.8",
+  "client": ["WindowMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
